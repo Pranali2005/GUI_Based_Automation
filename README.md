@@ -1,4 +1,4 @@
-# GUI-Based Data Cleaning Automation Using Python
+# Smart Analyzer Using Python
 
 ## Project Overview
 A desktop GUI application developed using Python to automate Excel data-cleaning operations.
