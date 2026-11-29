@@ -15,7 +15,6 @@ A desktop GUI application developed using Python to automate Excel data-cleaning
 - Python
 - Pandas
 - OpenPyXL
-- Tkinter (if used)
 
 ## Installation
 
